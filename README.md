@@ -32,6 +32,21 @@ Web designer e desenvolvedor front-end, **estudante de Engenharia de Software na
 
 > Proposta com escopo, prazo e valor fechados por escrito antes de qualquer pagamento. Código e arquivos do cliente após o pagamento integral.
 
+## 📣 Mural — Novidades 08/12/2026
+
+**Modelo grátis:** eu monto um modelo grátis pro seu negócio. Você vê antes e decide depois, sem compromisso.
+
+- Fanpage — R$ 497
+- Landing Page — R$ 697
+- Site Institucional — R$ 997
+- Loja 3D — R$ 2.497
+
+📲 WhatsApp: (11) 98942-6415 — https://wa.me/5511989426415
+🌐 Portfólio: https://rickdigitalestudio.github.io/profissional-rickdutra/
+📸 Instagram: https://www.instagram.com/estudiorickdigital
+
+> Do briefing ao site no ar, prazo por escrito.
+
 ## 🛠️ Tech Stack
 <p align="left">
   <img src="https://skillicons.dev/icons?i=js,ts,react,html,css,scss,nodejs,git,github,vscode&theme=dark" />
