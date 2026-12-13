@@ -6,7 +6,7 @@
 
 ## Prova, não promessa
 
-- **30 projetos publicados** no portfólio — lojas, sites e landing pages, todos abrindo ao vivo
+- **52 projetos publicados** no portfólio — lojas, sites e landing pages, todos abrindo ao vivo
 - **Novos sites premium entrando toda semana** (beleza, joalheria, marketplace, imóveis, casa inteligente e mais)
 - Cada projeto com página própria no GitHub Pages, SEO e link direto para testar no celular
 
